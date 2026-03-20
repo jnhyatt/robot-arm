@@ -1,0 +1,12 @@
+[package]
+name = "fake-fs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+hadris-fat = { version = "1", default-features = false, features = [
+    "sync",
+    "read",
+    "lfn",
+] }
+hadris-io = { version = "1", default-features = false, features = ["sync"] }

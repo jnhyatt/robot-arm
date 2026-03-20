@@ -1,0 +1,10 @@
+[build]
+target = "atmega1284p.json"
+target-dir = "../target"
+
+[target.'cfg(target_arch = "avr")']
+rustflags = ["-C", "target-cpu=atmega1284p"]
+
+[unstable]
+build-std = ["core"]
+build-std-features = ["compiler-builtins-mem"]

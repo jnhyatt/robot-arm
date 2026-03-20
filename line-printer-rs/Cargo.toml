@@ -1,0 +1,19 @@
+[package]
+name = "line-printer-rs"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "line_printer_rs"
+crate-type = ["staticlib"]
+test = false
+
+[profile.release]
+panic = "abort"
+
+[profile.dev]
+panic = "abort"
+opt-level = "s"
+
+[dependencies]
+arrayvec = { version = "0.7", default-features = false }
